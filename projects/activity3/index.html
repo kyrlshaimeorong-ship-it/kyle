@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 3 - Kyrl Shaime Orong</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+        
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        body::-webkit-scrollbar-track {
+            background: rgba(255,255,255,0.1);
+        }
+        
+        body::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.3);
+            border-radius: 4px;
+        }
+        
+        body::-webkit-scrollbar-thumb:hover {
+            background: rgba(255,255,255,0.5);
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -100px;
+            left: -100px;
+            animation: float1 15s ease-in-out infinite;
+        }
+        
+        body::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -150px;
+            right: -150px;
+            animation: float2 20s ease-in-out infinite;
+        }
+        
+        @keyframes float1 {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(100px, 100px); }
+        }
+        
+        @keyframes float2 {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(-80px, -80px); }
+        }
+
+        .card {
+            width: 380px;
+            text-align: center;
+            background: #fff;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            margin: 20px 0;
+            max-height: 90vh;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 30px 70px rgba(0,0,0,0.5);
+        }
+
+        .card img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            animation: pulse 3s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .card:hover img {
+            transform: scale(1.15) rotate(5deg);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+            border-color: #764ba2;
+        }
+
+        .card h2 {
+            margin-top: 25px;
+            color: #1e3c72;
+            font-size: 1.8rem;
+            font-weight: 700;
+            position: relative;
+        }
+        
+        .card h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: width 0.4s ease;
+        }
+        
+        .card:hover h2::after {
+            width: 60%;
+        }
+
+        .card p {
+            margin-top: 25px;
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: opacity 0.5s ease, max-height 0.5s ease, margin-top 0.5s ease;
+        }
+
+        .card:hover p {
+            opacity: 1;
+            max-height: 300px;
+            margin-top: 30px;
+        }
+
+        .card::after {
+            content: "Hover to see more";
+            display: block;
+            margin-top: 20px;
+            color: #999;
+            font-size: 0.95rem;
+            font-style: italic;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover::after {
+            opacity: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+
+            .card {
+                width: 280px;
+                padding: 25px;
+            }
+
+            .card img {
+                width: 130px;
+                height: 130px;
+            }
+
+            .card h2 {
+                font-size: 22px;
+            }
+
+            .card p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 300px;
+                padding: 20px;
+            }
+
+            .card img {
+                width: 110px;
+                height: 110px;
+                border: 3px solid #667eea;
+            }
+
+            .card h2 {
+                font-size: 20px;
+                margin-top: 15px;
+            }
+
+            .card p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .card::before {
+                font-size: 12px;
+                margin-top: 12px;
+            }
+        }
+
+        /* Touch devices - show text always on small screens */
+        @media (max-width: 480px) {
+            .card p {
+                opacity: 1;
+                max-height: 200px;
+                margin-top: 15px;
+            }
+
+            .card::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="../../pic/formal.jpg" alt="Kyrl Shaime Orong">
+        <h2>Kyrl Shaime Orong</h2>
+        <p>I am a Diploma Information Technology student focused on web development, creating modern, responsive, and user-friendly web applications with creative and functional solutions.</p>
+    </div>
+</body>
+</html>

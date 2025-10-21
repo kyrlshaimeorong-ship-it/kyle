@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyrl Shaime Orong - Portfolio</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#home">Kyrl<span class="text-dark">Shaime</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center text-white" data-aos="fade-up">
+                    <h1 class="display-3 fw-bold mb-3">Hello, I'm Kyrl Shaime Orong</h1>
+                    <h3 class="mb-4">Diploma Information Technology Student & Aspiring Web Developer</h3>
+                    <p class="lead mb-5">Building functional and creative websites with modern design and responsive layouts.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-light btn-lg me-3 px-4 smooth-scroll">
+                            <i class="fas fa-folder-open me-2"></i>View Projects
+                        </a>
+                        <button id="downloadCVBtn" class="btn btn-outline-light btn-lg px-4">
+                            <i class="fas fa-download me-2"></i>Download CV
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-white">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">About Me</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right">
+                    <div class="about-img-wrapper">
+                        <img src="pic/formal.jpg" alt="Kyrl Shaime Orong" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <h3 class="fw-bold mb-4 text-dark">Kyrl Shaime Orong</h3>
+                    <div class="about-info mb-4">
+                        <p class="mb-3"><i class="fas fa-birthday-cake text-primary me-2"></i><strong class="text-dark">Age:</strong> <span class="text-muted">21</span></p>
+                        <p class="mb-3"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong class="text-dark">Location:</strong> <span class="text-muted">Poblacion, Matanao, Davao del Sur</span></p>
+                        <p class="mb-3"><i class="fas fa-envelope text-primary me-2"></i><strong class="text-dark">Email:</strong> <a href="mailto:orongkyrlshaime@gmail.com" class="text-primary text-decoration-none">orongkyrlshaime@gmail.com</a></p>
+                    </div>
+                    <p class="lead text-muted" style="line-height: 1.8;">
+                        I'm a Diploma Information Technology student passionate about web design, development, and digital creativity. I love transforming ideas into interactive, responsive, and user-friendly websites.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-light">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">My Skills</h2>
+            <div class="row g-4">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fab fa-html5 fa-2x text-danger me-3"></i>
+                            <h5 class="mb-0">HTML5</h5>
+                            <span class="ms-auto fw-bold text-primary">95%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-danger" role="progressbar" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fab fa-css3-alt fa-2x text-primary me-3"></i>
+                            <h5 class="mb-0">CSS3</h5>
+                            <span class="ms-auto fw-bold text-primary">90%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar" role="progressbar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fab fa-js fa-2x text-warning me-3"></i>
+                            <h5 class="mb-0">JavaScript</h5>
+                            <span class="ms-auto fw-bold text-primary">80%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-warning" role="progressbar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="250">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fab fa-php fa-2x text-info me-3"></i>
+                            <h5 class="mb-0">PHP</h5>
+                            <span class="ms-auto fw-bold text-primary">78%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-info" role="progressbar" style="width: 78%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-database fa-2x text-success me-3"></i>
+                            <h5 class="mb-0">MySQL</h5>
+                            <span class="ms-auto fw-bold text-primary">82%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-success" role="progressbar" style="width: 82%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="350">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fab fa-bootstrap fa-2x text-purple me-3"></i>
+                            <h5 class="mb-0">Bootstrap</h5>
+                            <span class="ms-auto fw-bold text-primary">88%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-purple" role="progressbar" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mx-auto" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-card card border-0 shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-mobile-alt fa-2x text-secondary me-3"></i>
+                            <h5 class="mb-0">Responsive Design</h5>
+                            <span class="ms-auto fw-bold text-primary">85%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-secondary" role="progressbar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Education</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="education-card card border-0 shadow-lg p-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-university fa-3x text-primary me-4"></i>
+                                <div>
+                                    <h4 class="fw-bold mb-1">Davao del Sur State College</h4>
+                                    <p class="text-muted mb-0"><i class="fas fa-calendar-alt me-2"></i>2025 - Present</p>
+                                </div>
+                            </div>
+                            <div class="badge bg-primary mb-3">Diploma in Information Technology</div>
+                            <p class="text-muted mb-0">
+                                Currently pursuing advanced knowledge in information technology, focusing on software development, system administration, and emerging technologies in the IT field.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="education-card card border-0 shadow-lg p-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-graduation-cap fa-3x text-primary me-4"></i>
+                                <div>
+                                    <h4 class="fw-bold mb-1">Matanao National High School</h4>
+                                    <p class="text-muted mb-0"><i class="fas fa-calendar-alt me-2"></i>Senior High School Graduate</p>
+                                </div>
+                            </div>
+                            <div class="badge bg-primary mb-3">ICT - Information and Communications Technology</div>
+                            <p class="text-muted mb-0">
+                                Studied the fundamentals of programming, web development, and computer systems. Developed a strong foundation in HTML, CSS, and database management.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 bg-light">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Experience</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="timeline">
+                        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content card border-0 shadow-sm p-4">
+                                <span class="badge bg-primary mb-2">2024 - Present</span>
+                                <h5 class="fw-bold">Freelance Web Designer</h5>
+                                <p class="text-muted mb-0">Designed small portfolio and business websites for clients. Focus on creating responsive, user-friendly interfaces with modern design principles.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content card border-0 shadow-sm p-4">
+                                <span class="badge bg-primary mb-2">2023 - 2024</span>
+                                <h5 class="fw-bold">ICT Projects</h5>
+                                <p class="text-muted mb-0">Created mock web apps and UI layouts as part of school requirements. Developed skills in full-stack development and database integration.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">My Projects</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-card card h-100 border-0 shadow">
+                        <img src="pic/act1.png" class="card-img-top" alt="Activity 1">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Activity 1 - Profile Card</h5>
+                            <p class="card-text text-muted">A modern profile card with skills display, contact information, and responsive design using HTML & CSS.</p>
+                            <a href="projects/activity1/index.html" target="_blank" class="btn btn-primary w-100">
+                                <i class="fas fa-eye me-2"></i>View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-card card h-100 border-0 shadow">
+                        <img src="pic/act2.png" class="card-img-top" alt="Activity 2">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Activity 2 - Portfolio Layout</h5>
+                            <p class="card-text text-muted">A professional portfolio layout with sidebar navigation, skills table, and modern gradient design.</p>
+                            <a href="projects/activity2/index.html" target="_blank" class="btn btn-primary w-100">
+                                <i class="fas fa-eye me-2"></i>View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="project-card card h-100 border-0 shadow">
+                        <img src="pic/act3.png" class="card-img-top" alt="Activity 3">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Activity 3 - Hover Card</h5>
+                            <p class="card-text text-muted">An interactive hover card with smooth animations and modern effects built with CSS transitions.</p>
+                            <a href="projects/activity3/index.html" target="_blank" class="btn btn-primary w-100">
+                                <i class="fas fa-eye me-2"></i>View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="project-card card h-100 border-0 shadow">
+                        <img src="pic/act4.png" class="card-img-top" alt="Activity 4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Activity 4 - Toggle Info</h5>
+                            <p class="card-text text-muted">Interactive profile with toggle functionality using JavaScript to show and hide information dynamically.</p>
+                            <a href="projects/activity4/index.html" target="_blank" class="btn btn-primary w-100">
+                                <i class="fas fa-eye me-2"></i>View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="project-card card h-100 border-0 shadow">
+                        <img src="pic/act5.png" class="card-img-top" alt="Activity 5">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Activity 5 - Dark Mode Toggle</h5>
+                            <p class="card-text text-muted">A light and dark mode toggle feature with smooth transitions and color theme switching using JavaScript.</p>
+                            <a href="projects/activity5/index.html" target="_blank" class="btn btn-primary w-100">
+                                <i class="fas fa-eye me-2"></i>View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg p-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-body">
+                            <form id="contactForm">
+                                <div class="mb-4">
+                                    <label for="name" class="form-label fw-bold">Name</label>
+                                    <input type="text" class="form-control form-control-lg" id="name" placeholder="Your Name" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="email" class="form-label fw-bold">Email</label>
+                                    <input type="email" class="form-control form-control-lg" id="email" placeholder="your.email@example.com" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="message" class="form-label fw-bold">Message</label>
+                                    <textarea class="form-control form-control-lg" id="message" rows="5" placeholder="Your message..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </form>
+                            <div class="contact-info text-center mt-5">
+                                <h5 class="fw-bold mb-3">Contact Information</h5>
+                                <p class="mb-2">
+                                    <i class="fas fa-envelope text-primary me-2"></i>
+                                    <a href="mailto:orongkyrlshaime@gmail.com" class="text-decoration-none">orongkyrlshaime@gmail.com</a>
+                                </p>
+                                <p>
+                                    <i class="fab fa-facebook text-primary me-2"></i>
+                                    <a href="https://www.facebook.com/kyrlshaime.manzano" class="text-decoration-none">Facebook Profile</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2025 Kyrl Shaime Orong. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="https://www.facebook.com/kyrlshaime.manzano" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-github fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    <script src="cv-generator.js"></script>
+</body>
+</html>

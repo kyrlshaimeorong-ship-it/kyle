@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1 - Kyrl Shaime Orong</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            text-align: center;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+        
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        body::-webkit-scrollbar-track {
+            background: rgba(255,255,255,0.1);
+        }
+        
+        body::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.3);
+            border-radius: 4px;
+        }
+        
+        body::-webkit-scrollbar-thumb:hover {
+            background: rgba(255,255,255,0.5);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            padding: 40px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
+            margin-top: 10px;
+        }
+        
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin-top: 15px;
+            object-fit: cover;
+            border: 6px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        img:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            margin-top: -30px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        h2 {
+            color: #1e3c72;
+            font-size: 2rem;
+            margin: 30px 0 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #4CAF50, #45a049);
+            border-radius: 2px;
+        }
+        
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin: 20px auto;
+            max-width: 800px;
+        }
+        
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .skill-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 18px 28px;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+            transition: all 0.4s ease;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.6);
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+        
+        blockquote {
+            font-style: italic;
+            margin: 30px auto;
+            max-width: 700px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f9f9f9 0%, #e9ecef 100%);
+            border-left: 6px solid #4CAF50;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            color: #2c3e50;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        blockquote::before {
+            content: '"';
+            font-size: 4rem;
+            color: #4CAF50;
+            opacity: 0.3;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+        }
+        .contacts a {
+            display: inline-block;
+            margin: 15px 10px;
+            padding: 15px 35px;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+        
+        .contacts a:hover {
+            background: linear-gradient(135deg, #45a049 0%, #4CAF50 100%);
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(76, 175, 80, 0.6);
+        }
+        
+        .contacts a i {
+            margin-right: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 24px;
+            }
+            header p {
+                font-size: 14px;
+            }
+            .container {
+                padding: 15px;
+            }
+            img {
+                width: 120px;
+                height: 120px;
+            }
+            .skills {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .skill-card {
+                padding: 10px 15px;
+                font-size: 14px;
+            }
+            blockquote {
+                font-size: 16px;
+                padding: 15px;
+            }
+            h2 {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 20px;
+            }
+            header p {
+                font-size: 12px;
+                padding: 0 10px;
+            }
+            .container {
+                padding: 10px;
+            }
+            img {
+                width: 100px;
+                height: 100px;
+                border: 3px solid white;
+            }
+            .skills {
+                gap: 8px;
+            }
+            .skill-card {
+                padding: 8px 12px;
+                font-size: 12px;
+            }
+            blockquote {
+                font-size: 14px;
+                padding: 12px;
+                margin: 15px 10px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            p {
+                font-size: 14px;
+            }
+            .contacts a {
+                display: block;
+                margin: 8px auto;
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kyrl Shaime Orong</h1>
+        <p>Diploma Information Technology Student & Aspiring Web Developer</p>
+    </header>
+
+    <div class="container">
+        <img src="../../pic/formal.jpg" alt="Kyrl Shaime Orong">
+
+        <p>I am a Diploma Information Technology student focused on web development, creating modern responsive websites with creative and functional solutions.</p>
+
+        <h2>Goal After Graduation</h2>
+          <p>After graduating, I want to become a skilled web developer and UI/UX designer, creating innovative solutions that make a positive impact in the tech industry.</p>
+
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">PHP</div>
+            <div class="skill-card">Figma</div>
+        </div>
+
+        <h2>Favorite Quote</h2>
+        <blockquote>
+            "The only way to do great work is to love what you do." - Steve Jobs
+        </blockquote>
+
+        <h2>Contact Me</h2>
+        <div class="contacts">
+            <a href="#" target="_blank"><i class="fab fa-facebook"></i>Facebook</a>
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i>Instagram</a>
+            <a href="mailto:orongkyrlshaime@gmail.com"><i class="fas fa-envelope"></i>Email</a>
+        </div>
+    </div>
+</body>
+</html>
